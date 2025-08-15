@@ -4,6 +4,12 @@ export default function Services() {
       <>
         <h1>welcome to services route</h1>
         <Link href="/">Home</Link>
+        <p>
+        <Link href="/services/webDev">webDev</Link>
+        </p>
+        <p>
+        <Link href="/services/webDesign">webDesign</Link>
+        </p>
       </>
     );
   }
